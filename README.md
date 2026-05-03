@@ -1,18 +1,97 @@
-# React + Vite
+# 🎯 Quiz App (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and interactive Quiz Application built using React.
+This project includes a login system, timer-based questions, and a visually appealing result dashboard.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+* 🔐 Login Authentication (username & password)
+* ⏱️ Timer-based questions (auto next on timeout)
+* 🎯 Multiple-choice quiz system
+* 📊 Score tracking (Correct / Wrong / Total)
+* 🎉 Interactive result screen with progress bar
+* 🔄 Restart quiz functionality
+* 🎨 Clean and responsive UI
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+---
 
-Note: This will impact Vite dev & build performances.
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+* React.js
+* JavaScript (ES6+)
+* CSS3
+* Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 📂 Project Structure
+
+src/
+│── components/
+│   └── QuestionBank.jsx
+│── App.jsx
+│── index.css
+│── main.jsx
+
+---
+
+## ⚙️ Installation & Setup
+
+1. Clone the repository:
+   git clone https://github.com/your-username/quiz-app-react.git
+
+2. Navigate to project folder:
+   cd quiz-app-react
+
+3. Install dependencies:
+   npm install
+
+4. Run the project:
+   npm run dev
+
+5. Open in browser:
+   http://localhost:5173
+
+---
+
+## 🔑 Login Credentials
+
+Username: admin
+Password: 1234
+
+---
+
+## 📸 Screenshots
+
+* Login Page
+* Quiz Interface
+* Result Dashboard
+
+(Add screenshots here for better impact)
+
+---
+
+## 🌟 Future Improvements
+
+* API-based dynamic questions
+* Category-wise quiz selection
+* Leaderboard system
+* User authentication with backend
+* Sound effects & animations
+
+---
+
+## 📌 Author
+
+Naman Kumar
+GitHub: https://github.com/namansingh31
+
+---
+
+## ⭐ If you like this project
+
+Give it a ⭐ on GitHub and share it!
+
+---
