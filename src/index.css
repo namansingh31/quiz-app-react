@@ -1,0 +1,233 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: linear-gradient(180deg, #5f2c82, #000);
+  color: white;
+}
+
+
+
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1a0f3c, #0f0c29);
+}
+
+.login-box {
+  width: 320px;
+  padding: 30px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 30px rgba(0,0,0,0.6);
+  text-align: center;
+}
+
+.login-box h2 {
+  color: white;
+}
+
+.login-box p {
+  color: #ccc;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.1);
+  color: white;
+  transition: 0.3s;
+}
+
+.login-box input:focus {
+  background: rgba(255,255,255,0.2);
+  box-shadow: 0 0 10px #ff8c00;
+}
+
+.login-box input::placeholder {
+  color: #ccc;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(45deg, #ff8c00, #ff4d00);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-box button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(255,140,0,0.6);
+}
+
+
+
+.app {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: #1b1445;
+  padding: 20px;
+  border-radius: 20px;
+  width: 350px;
+  border: 2px solid black;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+}
+
+.badge.dark {
+  background: #111;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+
+.badge.orange {
+  background: orange;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+
+.question {
+  margin: 20px 0;
+}
+
+.option {
+  background: white;
+  color: black;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 2px solid black;
+  cursor: pointer;
+}
+
+.option.correct {
+  background: green;
+  color: white;
+}
+
+.option.wrong {
+  background: red;
+  color: white;
+}
+
+.next {
+  width: 100%;
+  padding: 10px;
+  background: orange;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+}
+
+
+
+.result {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1a0f3c, #0f0c29);
+}
+
+.result-card {
+  width: 320px;
+  padding: 30px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(20px);
+  text-align: center;
+  box-shadow: 0 0 40px rgba(0,0,0,0.6);
+}
+
+.result-icon {
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+.result-sub {
+  opacity: 0.7;
+  margin-bottom: 20px;
+}
+
+.result-card h2 {
+  color: white;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(45deg, #ff8c00, #ff4d00);
+  border-radius: 10px;
+}
+
+.score-box {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+}
+
+.score-box div {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: white;
+}
+
+.correct {
+  background: linear-gradient(45deg, #00c853, #009624);
+}
+
+.total {
+  background: linear-gradient(45deg, #2196f3, #1565c0);
+}
+
+.wrong {
+  background: linear-gradient(45deg, #ff1744, #d50000);
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(45deg, #ff8c00, #ff4d00);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
